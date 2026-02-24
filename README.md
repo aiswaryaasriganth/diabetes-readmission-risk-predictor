@@ -45,10 +45,10 @@ Model performance was validated using standard machine learning evaluation metri
 
 ## How to Run the Project
 
-git clone https://github.com/aiswaryaasriganth/diabetes-readmission-risk-predictor.git
-cd diabetes-readmission-risk-predictor
-pip install -r requirements.txt
-python app.py
+- git clone https://github.com/aiswaryaasriganth/diabetes-readmission-risk-predictor.git
+- cd diabetes-readmission-risk-predictor
+- pip install -r requirements.txt
+- python app.py
 
 ## Future Enhancements
 
