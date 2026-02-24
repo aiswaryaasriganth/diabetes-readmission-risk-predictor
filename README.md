@@ -52,8 +52,8 @@ Model performance was validated using standard machine learning evaluation metri
 
 ## Future Enhancements
 
-Deploy on cloud infrastructure (AWS / Azure)
-Add Explainable AI (SHAP analysis)
-Integrate with hospital EMR systems
-Implement model bias auditing
-Dockerize the application
+- Deploy on cloud infrastructure (AWS / Azure)
+- Add Explainable AI (SHAP analysis)
+- Integrate with hospital EMR systems
+- Implement model bias auditing
+- Dockerize the application
