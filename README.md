@@ -66,12 +66,7 @@ This project uses MySQL.
 Before running the application:
 
 1. Create a MySQL database.
-2. Update the 'application.properties' file with your database credentials:
-
-spring.datasource.url=jdbc:mysql://localhost:3306/your_database_name
-spring.datasource.username=your_username
-spring.datasource.password=your_password
-spring.jpa.hibernate.ddl-auto=update
+2. Update the 'application.properties' file with your database credentials.
 
 ## How to Run the Application
 
