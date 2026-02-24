@@ -55,7 +55,7 @@ DELETE  /resources/{id}
 
 ## Swagger Documentation
 
-http://localhost:8080/swagger-ui/index.html](http://localhost:8080/swagger-ui/index.html
+http://localhost:8080/swagger-ui/index.html
 
 Swagger provides interactive API documentation to test endpoints directly from the browser.
 
